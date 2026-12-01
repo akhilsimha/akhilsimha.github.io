@@ -1,3 +1,82 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Notes on Akhil Simha</title><link>https://akhilsimha.github.io/blog/</link><description>Recent content in Notes on Akhil Simha</description><generator>Hugo</generator><language>en-us</language><lastBuildDate>Tue, 18 Aug 2026 21:11:26 +0200</lastBuildDate><atom:link href="https://akhilsimha.github.io/blog/index.xml" rel="self" type="application/rss+xml"/><item><title>DMA &amp; DAC in STM32</title><link>https://akhilsimha.github.io/blog/dma_dac/</link><pubDate>Tue, 18 Aug 2026 21:11:26 +0200</pubDate><guid>https://akhilsimha.github.io/blog/dma_dac/</guid><description>Introduction Direct Memory Access is controller that receives a request and responds or starts a request and a peripheral performs operation.</description></item><item><title>Understanding MOSFET</title><link>https://akhilsimha.github.io/blog/mosfet/</link><pubDate>Wed, 25 Feb 2026 21:31:15 +0100</pubDate><guid>https://akhilsimha.github.io/blog/mosfet/</guid><description>[In Progress] Notes about MOSFET.
-PMOS: Needs LOW voltage at Gate with respect to source to switch ON.</description></item><item><title>Diodes</title><link>https://akhilsimha.github.io/blog/diodes/</link><pubDate>Mon, 23 Feb 2026 23:23:57 +0100</pubDate><guid>https://akhilsimha.github.io/blog/diodes/</guid><description>[In Progress] Notes about Diodes.
-Diode allows current to flow in the forward direction when enough forward voltage is applied.</description></item><item><title>Git Cheat Sheet</title><link>https://akhilsimha.github.io/blog/personalgitcheatsheet/</link><pubDate>Sun, 29 Jun 2025 11:28:43 +0200</pubDate><guid>https://akhilsimha.github.io/blog/personalgitcheatsheet/</guid><description>This is my personal Git Cheat Sheet that I refer to when I forget (which I always do).</description></item><item><title>Serial Mode Communication</title><link>https://akhilsimha.github.io/blog/serialpython/</link><pubDate>Tue, 11 Mar 2025 00:00:00 +0100</pubDate><guid>https://akhilsimha.github.io/blog/serialpython/</guid><description>UART Points UART uses two wires - Tx &amp;amp; Rx Communication can be simplex, duplex or full-duplex Data is tranmsitted in frames.</description></item><item><title>Linker</title><link>https://akhilsimha.github.io/blog/linker/</link><pubDate>Mon, 09 Dec 2024 19:08:11 +0100</pubDate><guid>https://akhilsimha.github.io/blog/linker/</guid><description>The linker file (or linker script) plays a crucial role in embedded systems development, defining how the program&amp;rsquo;s sections (like code, data, and stack) are placed in the memory map of the target device.</description></item><item><title>Interrupts</title><link>https://akhilsimha.github.io/blog/interrupts/</link><pubDate>Fri, 15 Nov 2024 18:45:14 +0100</pubDate><guid>https://akhilsimha.github.io/blog/interrupts/</guid><description>In an embedded system, an interrupt is a software or hardware signal that temporarily pauses(halts) what ever program is running to work on something that has higher priority.</description></item><item><title>ESP32 WROOM - NRND</title><link>https://akhilsimha.github.io/blog/esp32parts/</link><pubDate>Mon, 30 Sep 2024 00:00:00 +0200</pubDate><guid>https://akhilsimha.github.io/blog/esp32parts/</guid><description>And yet again, I decided to order components from AliExpress with the least hope of finding a working ESP32 by Espressif, but to my surprise it does work quiet well !</description></item><item><title>Encryption of Text file with wolfCrypt</title><link>https://akhilsimha.github.io/blog/wolfssltext/</link><pubDate>Mon, 23 Sep 2024 19:20:55 +0200</pubDate><guid>https://akhilsimha.github.io/blog/wolfssltext/</guid><description>Introduction: This tutorial guides you through installing and using wolfCrypt, a cryptographic library by wolfSSL, to encrypt a text file on a Windows machine.</description></item><item><title>Logic Analyzer</title><link>https://akhilsimha.github.io/blog/logicanalyzer/</link><pubDate>Sun, 22 Sep 2024 00:00:00 +0200</pubDate><guid>https://akhilsimha.github.io/blog/logicanalyzer/</guid><description>Introduction: As an embedded engineer, a reliable logic analyzer is an essential tool for debugging and troubleshooting projects.</description></item></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Notes on Akhil Simha</title>
+    <link>http://localhost:1313/blog/</link>
+    <description>Recent content in Notes on Akhil Simha</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Tue, 18 Aug 2026 21:11:26 +0200</lastBuildDate>
+    <atom:link href="http://localhost:1313/blog/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>DMA &amp; DAC in STM32</title>
+      <link>http://localhost:1313/blog/dma_dac/</link>
+      <pubDate>Tue, 18 Aug 2026 21:11:26 +0200</pubDate>
+      <guid>http://localhost:1313/blog/dma_dac/</guid>
+      <description>Introduction Direct Memory Access is controller that receives a request and responds or starts a request and a peripheral performs operation.</description>
+    </item>
+    <item>
+      <title>Understanding MOSFET</title>
+      <link>http://localhost:1313/blog/mosfet/</link>
+      <pubDate>Wed, 25 Feb 2026 21:31:15 +0100</pubDate>
+      <guid>http://localhost:1313/blog/mosfet/</guid>
+      <description>[In Progress] Notes about MOSFET.&#xA;PMOS: Needs LOW voltage at Gate with respect to source to switch ON.</description>
+    </item>
+    <item>
+      <title>Diodes</title>
+      <link>http://localhost:1313/blog/diodes/</link>
+      <pubDate>Mon, 23 Feb 2026 23:23:57 +0100</pubDate>
+      <guid>http://localhost:1313/blog/diodes/</guid>
+      <description>[In Progress] Notes about Diodes.&#xA;Diode allows current to flow in the forward direction when enough forward voltage is applied.</description>
+    </item>
+    <item>
+      <title>Git Cheat Sheet</title>
+      <link>http://localhost:1313/blog/personalgitcheatsheet/</link>
+      <pubDate>Sun, 29 Jun 2025 11:28:43 +0200</pubDate>
+      <guid>http://localhost:1313/blog/personalgitcheatsheet/</guid>
+      <description>This is my personal Git Cheat Sheet that I refer to when I forget (which I always do).</description>
+    </item>
+    <item>
+      <title>Serial Mode Communication</title>
+      <link>http://localhost:1313/blog/serialpython/</link>
+      <pubDate>Tue, 11 Mar 2025 00:00:00 +0100</pubDate>
+      <guid>http://localhost:1313/blog/serialpython/</guid>
+      <description>UART Points UART uses two wires - Tx &amp;amp; Rx Communication can be simplex, duplex or full-duplex Data is tranmsitted in frames.</description>
+    </item>
+    <item>
+      <title>Linker</title>
+      <link>http://localhost:1313/blog/linker/</link>
+      <pubDate>Mon, 09 Dec 2024 19:08:11 +0100</pubDate>
+      <guid>http://localhost:1313/blog/linker/</guid>
+      <description>The linker file (or linker script) plays a crucial role in embedded systems development, defining how the program&amp;rsquo;s sections (like code, data, and stack) are placed in the memory map of the target device.</description>
+    </item>
+    <item>
+      <title>Interrupts</title>
+      <link>http://localhost:1313/blog/interrupts/</link>
+      <pubDate>Fri, 15 Nov 2024 18:45:14 +0100</pubDate>
+      <guid>http://localhost:1313/blog/interrupts/</guid>
+      <description>In an embedded system, an interrupt is a software or hardware signal that temporarily pauses(halts) what ever program is running to work on something that has higher priority.</description>
+    </item>
+    <item>
+      <title>ESP32 WROOM - NRND</title>
+      <link>http://localhost:1313/blog/esp32parts/</link>
+      <pubDate>Mon, 30 Sep 2024 00:00:00 +0200</pubDate>
+      <guid>http://localhost:1313/blog/esp32parts/</guid>
+      <description>And yet again, I decided to order components from AliExpress with the least hope of finding a working ESP32 by Espressif, but to my surprise it does work quiet well !</description>
+    </item>
+    <item>
+      <title>Encryption of Text file with wolfCrypt</title>
+      <link>http://localhost:1313/blog/wolfssltext/</link>
+      <pubDate>Mon, 23 Sep 2024 19:20:55 +0200</pubDate>
+      <guid>http://localhost:1313/blog/wolfssltext/</guid>
+      <description>Introduction: This tutorial guides you through installing and using wolfCrypt, a cryptographic library by wolfSSL, to encrypt a text file on a Windows machine.</description>
+    </item>
+    <item>
+      <title>Logic Analyzer</title>
+      <link>http://localhost:1313/blog/logicanalyzer/</link>
+      <pubDate>Sun, 22 Sep 2024 00:00:00 +0200</pubDate>
+      <guid>http://localhost:1313/blog/logicanalyzer/</guid>
+      <description>Introduction: As an embedded engineer, a reliable logic analyzer is an essential tool for debugging and troubleshooting projects.</description>
+    </item>
+  </channel>
+</rss>
